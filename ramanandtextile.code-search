@@ -1,0 +1,14 @@
+# Query: lakshaygarg0026@gmail.com
+# ContextLines: 1
+
+3 results - 1 file
+
+src\App.tsx:
+  228  
+  229:   <a href="mailto:ramanandtextile@gmail.com?subject=Fabric%20Enquiry%20-%20Ramanand%20Textile" className="primary-button">
+  230      Send An Enquiry <ArrowRight size={17} />
+
+  261        <p>Kishangarh, Rajasthan, India</p>
+  262:       <a href="mailto:ramanandtextile@gmail.com">
+  263:         ramanandtextile@gmail.com
+  264        </a>
