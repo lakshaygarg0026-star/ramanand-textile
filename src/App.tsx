@@ -226,7 +226,7 @@ function App() {
     Our team will work with you to understand your sourcing requirements.
   </p>
 
-  <a href="mailto:lakshaygarg0026@gmail.com?subject=Fabric%20Enquiry%20-%20Ramanand%20Textile" className="primary-button">
+  <a href="mailto:ramanandtextile@gmail.com?subject=Fabric%20Enquiry%20-%20Ramanand%20Textile" className="primary-button">
     Send An Enquiry <ArrowRight size={17} />
   </a>
 
@@ -259,8 +259,8 @@ function App() {
     <div className="footer-contact">
       <h4>GET IN TOUCH</h4>
       <p>Kishangarh, Rajasthan, India</p>
-      <a href="mailto:lakshaygarg0026@gmail.com">
-        lakshaygarg0026@gmail.com
+      <a href="mailto:ramanandtextile@gmail.com">
+        ramanandtextile@gmail.com
       </a>
     </div>
 
